@@ -75,7 +75,7 @@ int numberOfBeacons = NUMBER_HERE;
 <!-- License -->
 ## :warning: License
 
-Distributed under the Apache License. See LICENSE.txt for more information.
+Distributed under the GNU GENERAL License. See LICENSE.txt for more information.
 
 
 <!-- Contact -->

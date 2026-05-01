@@ -10,7 +10,7 @@
 <!-- Badges -->
 
 <h4>
-    <a href="https://www.instagram.com/50promilyazılımcı/">INSTAGRAM</a>
+    <a href="https://www.instagram.com/50promilyazilimci/">INSTAGRAM</a>
   <span> · </span>
     <a href="https://www.youtube.com/c/enessquik">YOUTUBE</a>
   <span> · </span>
